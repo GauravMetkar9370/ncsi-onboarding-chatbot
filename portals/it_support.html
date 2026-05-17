@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NCS IT Support</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; }
+  .topbar { background: #0a1628; padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+  .topbar-logo { width: 36px; height: 36px; background: #e8401c; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; }
+  .topbar-title { color: white; font-size: 16px; font-weight: 600; }
+  .topbar-sub { color: #64748b; font-size: 12px; }
+  .nav { background: #111d35; padding: 0 24px; display: flex; gap: 24px; }
+  .nav a { color: #94a3b8; text-decoration: none; padding: 12px 0; font-size: 13px; display: inline-block; border-bottom: 2px solid transparent; }
+  .nav a:hover, .nav a.active { color: #e8401c; border-bottom-color: #e8401c; }
+  .body { padding: 24px; max-width: 1100px; margin: 0 auto; }
+  .welcome { background: #0a1628; border-left: 4px solid #e8401c; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; color: white; }
+  .welcome h2 { font-size: 18px; margin-bottom: 4px; }
+  .welcome p { color: #64748b; font-size: 13px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+  .stat { background: white; border-radius: 10px; padding: 16px; border: 1px solid #e2e8f0; border-top: 3px solid #e8401c; text-align: center; }
+  .stat-num { font-size: 28px; font-weight: 700; color: #e8401c; }
+  .stat-lbl { font-size: 11px; color: #64748b; margin-top: 4px; }
+  .section-title { font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 12px; }
+  .form-box { background: white; border-radius: 12px; padding: 20px; border: 1px solid #e2e8f0; margin-bottom: 24px; }
+  .form-row { margin-bottom: 14px; }
+  .form-row label { display: block; font-size: 12px; color: #64748b; margin-bottom: 5px; font-weight: 600; }
+  .form-row select, .form-row input, .form-row textarea { width: 100%; padding: 9px 12px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13px; color: #1e293b; background: #f8fafc; }
+  .form-row textarea { height: 80px; resize: none; }
+  .submit-btn { background: #e8401c; color: white; border: none; border-radius: 8px; padding: 10px 24px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .ticket-row { background: white; border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #e2e8f0; }
+  .ticket-info h4 { font-size: 13px; font-weight: 600; color: #1e293b; }
+  .ticket-info p { font-size: 12px; color: #64748b; margin-top: 2px; }
+  .badge { padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .badge-green { background: #dcfce7; color: #166534; }
+  .badge-amber { background: #fef3c7; color: #92400e; }
+  .badge-blue { background: #dbeafe; color: #1e40af; }
+  .badge-red { background: #fee2e2; color: #991b1b; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-logo">💻</div>
+  <div>
+    <div class="topbar-title">NCS IT Support Portal</div>
+    <div class="topbar-sub">ServiceNow — Powered by NCS Group</div>
+  </div>
+</div>
+
+<div class="nav">
+  <a href="#" class="active">Dashboard</a>
+  <a href="#">My Tickets</a>
+  <a href="#">Access Requests</a>
+  <a href="#">Assets</a>
+  <a href="#">Knowledge Base</a>
+</div>
+
+<div class="body">
+  <div class="welcome">
+    <h2>💻 IT Service Portal</h2>
+    <p>Raise tickets, request access, track incidents and manage your IT assets.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-num">2</div><div class="stat-lbl">Open Tickets</div></div>
+    <div class="stat"><div class="stat-num">1</div><div class="stat-lbl">Pending Approval</div></div>
+    <div class="stat"><div class="stat-num">8</div><div class="stat-lbl">Resolved (30 days)</div></div>
+    <div class="stat"><div class="stat-num">4h</div><div class="stat-lbl">Avg Resolution Time</div></div>
+  </div>
+
+  <p class="section-title">Raise New Ticket</p>
+  <div class="form-box">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+      <div class="form-row">
+        <label>Category</label>
+        <select>
+          <option>VPN Access Issue</option>
+          <option>Software Installation</option>
+          <option>Hardware Problem</option>
+          <option>Account Access</option>
+          <option>GitHub or Jira Access</option>
+          <option>Azure or GCP Access</option>
+          <option>Laptop Not Working</option>
+          <option>Email Issue</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Priority</label>
+        <select>
+          <option>P3 Medium — 1 Business Day</option>
+          <option>P2 High — 4 Hours</option>
+          <option>P1 Critical — 1 Hour</option>
+          <option>P4 Low — 3 Business Days</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <label>Subject</label>
+      <input type="text" placeholder="Brief description of your issue" />
+    </div>
+    <div class="form-row">
+      <label>Description</label>
+      <textarea placeholder="Describe your issue in detail. Include error messages if any."></textarea>
+    </div>
+    <button class="submit-btn">Submit Ticket</button>
+  </div>
+
+  <p class="section-title">My Open Tickets</p>
+
+  <div class="ticket-row">
+    <div class="ticket-info">
+      <h4>INC-20241 — VPN not connecting from home</h4>
+      <p>Raised 3 hours ago · P2 High · Assigned to: IT Team Pune</p>
+    </div>
+    <span class="badge badge-amber">In Progress</span>
+  </div>
+  <div class="ticket-row">
+    <div class="ticket-info">
+      <h4>INC-20238 — GitHub repository access request</h4>
+      <p>Raised yesterday · P3 Medium · Awaiting manager approval</p>
+    </div>
+    <span class="badge badge-blue">Pending Approval</span>
+  </div>
+  <div class="ticket-row">
+    <div class="ticket-info">
+      <h4>INC-20225 — Cisco AnyConnect installation on MacBook</h4>
+      <p>Raised 3 days ago · P3 Medium · Resolved by IT Team</p>
+    </div>
+    <span class="badge badge-green">Resolved</span>
+  </div>
+</div>
+
+</body>
+</html>

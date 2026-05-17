@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NCS Intranet</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; }
+  .topbar { background: #0a1628; padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+  .topbar-logo { width: 36px; height: 36px; background: #e8401c; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; }
+  .topbar-title { color: white; font-size: 16px; font-weight: 600; }
+  .topbar-sub { color: #64748b; font-size: 12px; }
+  .nav { background: #111d35; padding: 0 24px; display: flex; gap: 24px; }
+  .nav a { color: #94a3b8; text-decoration: none; padding: 12px 0; font-size: 13px; display: inline-block; border-bottom: 2px solid transparent; }
+  .nav a:hover, .nav a.active { color: #e8401c; border-bottom-color: #e8401c; }
+  .body { padding: 24px; max-width: 1100px; margin: 0 auto; }
+  .hero { background: #0a1628; border-left: 4px solid #e8401c; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; color: white; }
+  .hero h2 { font-size: 18px; margin-bottom: 4px; }
+  .hero p { color: #64748b; font-size: 13px; }
+  .grid2 { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+  .section-title { font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 12px; }
+  .news-card { background: white; border-radius: 10px; padding: 16px; margin-bottom: 10px; border: 1px solid #e2e8f0; border-left: 3px solid #e8401c; }
+  .news-card h4 { font-size: 13px; font-weight: 600; color: #1e293b; margin-bottom: 4px; }
+  .news-card p { font-size: 12px; color: #64748b; }
+  .news-meta { font-size: 11px; color: #94a3b8; margin-top: 6px; }
+  .quick-link { background: white; border-radius: 10px; padding: 14px; margin-bottom: 8px; display: flex; align-items: center; gap: 12px; border: 1px solid #e2e8f0; cursor: pointer; }
+  .quick-link:hover { border-color: #e8401c; }
+  .ql-icon { width: 36px; height: 36px; background: #fff1ee; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .ql-text h4 { font-size: 13px; font-weight: 600; color: #1e293b; }
+  .ql-text p { font-size: 11px; color: #64748b; }
+  .holiday-row { background: white; border-radius: 8px; padding: 10px 14px; margin-bottom: 6px; display: flex; justify-content: space-between; border: 1px solid #e2e8f0; font-size: 13px; }
+  .holiday-row span:first-child { color: #1e293b; font-weight: 500; }
+  .holiday-row span:last-child { color: #64748b; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-logo">📚</div>
+  <div>
+    <div class="topbar-title">NCS Intranet</div>
+    <div class="topbar-sub">NCSI Technologies — Internal Portal</div>
+  </div>
+</div>
+
+<div class="nav">
+  <a href="#" class="active">Home</a>
+  <a href="#">News</a>
+  <a href="#">Org Chart</a>
+  <a href="#">Policies</a>
+  <a href="#">Events</a>
+  <a href="#">Office Locations</a>
+</div>
+
+<div class="body">
+  <div class="hero">
+    <h2>📢 NCS Intranet — Stay Connected</h2>
+    <p>Company news, announcements, policies and resources all in one place.</p>
+  </div>
+
+  <div class="grid2">
+    <div>
+      <p class="section-title">Latest Announcements</p>
+
+      <div class="news-card">
+        <h4>🎉 NCS Impact 2024 — Changing the Game</h4>
+        <p>NCS Impact 2024 themed Changing the Game was attended by over 1,200 participants and 90 global attendees from Australia, China, Hong Kong, Japan and Southeast Asia.</p>
+        <div class="news-meta">Posted by Corporate Communications · 2 days ago</div>
+      </div>
+
+      <div class="news-card">
+        <h4>🤝 NCS Expanded Microsoft Collaboration — AI and Cloud Innovation</h4>
+        <p>NCS announced expanded collaboration with Microsoft to accelerate AI and Cloud solutions across Asia Pacific. The Pune delivery centre is a key part of this initiative.</p>
+        <div class="news-meta">Posted by Leadership Team · 1 week ago</div>
+      </div>
+
+      <div class="news-card">
+        <h4>📋 2025 Holiday Calendar Now Available</h4>
+        <p>The 2025 public holiday calendar for India and Singapore has been published. Download from HR Portal. India observes 3 national holidays plus 8 regional optional holidays.</p>
+        <div class="news-meta">Posted by HR Team · 2 weeks ago</div>
+      </div>
+
+      <div class="news-card">
+        <h4>🔐 New Security Policy — MFA Mandatory for All Cloud Access</h4>
+        <p>Effective immediately, MFA via Microsoft Authenticator is mandatory for all Azure, GCP and AWS access. Contact IT via ServiceNow if you need help setting up MFA.</p>
+        <div class="news-meta">Posted by NCS Cybersecurity Team · 3 weeks ago</div>
+      </div>
+    </div>
+
+    <div>
+      <p class="section-title">Quick Access</p>
+      <div class="quick-link">
+        <div class="ql-icon">📄</div>
+        <div class="ql-text"><h4>HR Policies</h4><p>Leave, travel, code of conduct</p></div>
+      </div>
+      <div class="quick-link">
+        <div class="ql-icon">🗺️</div>
+        <div class="ql-text"><h4>Org Chart</h4><p>NCS Group structure</p></div>
+      </div>
+      <div class="quick-link">
+        <div class="ql-icon">📅</div>
+        <div class="ql-text"><h4>Holiday List 2025</h4><p>India and Singapore</p></div>
+      </div>
+      <div class="quick-link">
+        <div class="ql-icon">🏢</div>
+        <div class="ql-text"><h4>Office Locations</h4><p>Global NCS offices</p></div>
+      </div>
+      <div class="quick-link">
+        <div class="ql-icon">🎓</div>
+        <div class="ql-text"><h4>DoJo Learning</h4><p>Courses and certifications</p></div>
+      </div>
+
+      <p class="section-title" style="margin-top:20px;">India Public Holidays 2025</p>
+      <div class="holiday-row"><span>Republic Day</span><span>Jan 26</span></div>
+      <div class="holiday-row"><span>Holi</span><span>Mar 14</span></div>
+      <div class="holiday-row"><span>Good Friday</span><span>Apr 18</span></div>
+      <div class="holiday-row"><span>Independence Day</span><span>Aug 15</span></div>
+      <div class="holiday-row"><span>Gandhi Jayanti</span><span>Oct 2</span></div>
+      <div class="holiday-row"><span>Diwali</span><span>Oct 20</span></div>
+      <div class="holiday-row"><span>Christmas</span><span>Dec 25</span></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

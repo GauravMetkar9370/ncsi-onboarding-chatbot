@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NCS Learning — LMS</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; }
+  .topbar { background: #0a1628; padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+  .topbar-logo { width: 36px; height: 36px; background: #e8401c; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; }
+  .topbar-title { color: white; font-size: 16px; font-weight: 600; }
+  .topbar-sub { color: #64748b; font-size: 12px; }
+  .nav { background: #111d35; padding: 0 24px; display: flex; gap: 24px; }
+  .nav a { color: #94a3b8; text-decoration: none; padding: 12px 0; font-size: 13px; display: inline-block; border-bottom: 2px solid transparent; }
+  .nav a:hover, .nav a.active { color: #e8401c; border-bottom-color: #e8401c; }
+  .body { padding: 24px; max-width: 1100px; margin: 0 auto; }
+  .hero { background: #0a1628; border-left: 4px solid #e8401c; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; color: white; }
+  .hero h2 { font-size: 18px; margin-bottom: 4px; }
+  .hero p { color: #64748b; font-size: 13px; }
+  .stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-bottom: 24px; }
+  .stat { background: white; border-radius: 10px; padding: 16px; border: 1px solid #e2e8f0; border-top: 3px solid #e8401c; text-align: center; }
+  .stat-num { font-size: 28px; font-weight: 700; color: #e8401c; }
+  .stat-lbl { font-size: 11px; color: #64748b; margin-top: 4px; }
+  .section-title { font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 12px; }
+  .course-card { background: white; border-radius: 10px; padding: 16px; margin-bottom: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 14px; }
+  .course-icon { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+  .course-info { flex: 1; }
+  .course-info h4 { font-size: 13px; font-weight: 600; color: #1e293b; margin-bottom: 3px; }
+  .course-info p { font-size: 12px; color: #64748b; }
+  .progress-bar { height: 5px; background: #e2e8f0; border-radius: 3px; margin-top: 8px; }
+  .progress-fill { height: 5px; background: #e8401c; border-radius: 3px; }
+  .badge { padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; flex-shrink: 0; }
+  .badge-green { background: #dcfce7; color: #166534; }
+  .badge-amber { background: #fef3c7; color: #92400e; }
+  .badge-blue { background: #dbeafe; color: #1e40af; }
+  .badge-red { background: #fee2e2; color: #991b1b; }
+  .cert-card { background: white; border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #e2e8f0; }
+  .cert-info h4 { font-size: 13px; font-weight: 600; color: #1e293b; }
+  .cert-info p { font-size: 12px; color: #64748b; margin-top: 2px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-logo">🎓</div>
+  <div>
+    <div class="topbar-title">NCS Learning Management System</div>
+    <div class="topbar-sub">DoJo — Powered by NCS Group · 55 Specialisations</div>
+  </div>
+</div>
+
+<div class="nav">
+  <a href="#" class="active">My Learning</a>
+  <a href="#">Course Catalogue</a>
+  <a href="#">Certifications</a>
+  <a href="#">DoJo Labs</a>
+  <a href="#">My Progress</a>
+</div>
+
+<div class="body">
+  <div class="hero">
+    <h2>🎓 NCS Learning — DoJo Platform</h2>
+    <p>Structured learning paths, hands-on labs and certification support across 55 specialisations.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-num">3</div><div class="stat-lbl">Completed</div></div>
+    <div class="stat"><div class="stat-num">2</div><div class="stat-lbl">In Progress</div></div>
+    <div class="stat"><div class="stat-num">2</div><div class="stat-lbl">Due This Week</div></div>
+    <div class="stat"><div class="stat-num">12h</div><div class="stat-lbl">Learning Hours</div></div>
+  </div>
+
+  <p class="section-title">Mandatory Trainings — Complete Within Deadline</p>
+
+  <div class="course-card">
+    <div class="course-icon" style="background:#dcfce7;">✅</div>
+    <div class="course-info">
+      <h4>Information Security Awareness</h4>
+      <p>Completed on Nov 5, 2024 · Duration: 2 hours · Due within 7 days of joining</p>
+      <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+    </div>
+    <span class="badge badge-green">Completed</span>
+  </div>
+
+  <div class="course-card">
+    <div class="course-icon" style="background:#dcfce7;">✅</div>
+    <div class="course-info">
+      <h4>POSH — Prevention of Sexual Harassment</h4>
+      <p>Completed on Nov 5, 2024 · Duration: 1 hour · Due within 7 days of joining</p>
+      <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+    </div>
+    <span class="badge badge-green">Completed</span>
+  </div>
+
+  <div class="course-card">
+    <div class="course-icon" style="background:#fef3c7;">📘</div>
+    <div class="course-info">
+      <h4>Data Privacy and GDPR Basics</h4>
+      <p>60% complete · Duration: 1.5 hours · Due within 14 days of joining</p>
+      <div class="progress-bar"><div class="progress-fill" style="width:60%"></div></div>
+    </div>
+    <span class="badge badge-amber">In Progress</span>
+  </div>
+
+  <div class="course-card">
+    <div class="course-icon" style="background:#dbeafe;">📋</div>
+    <div class="course-info">
+      <h4>NCS Code of Conduct and Ethics</h4>
+      <p>Not started · Duration: 30 minutes · Due within 7 days of joining</p>
+      <div class="progress-bar"><div class="progress-fill" style="width:0%"></div></div>
+    </div>
+    <span class="badge badge-red">Overdue</span>
+  </div>
+
+  <p class="section-title" style="margin-top:20px;">Available Certifications — NCS Sponsored</p>
+
+  <div class="cert-card">
+    <div class="cert-info">
+      <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+      <p>NCS sponsors exam fee on first attempt pass · Self-paced learning available</p>
+    </div>
+    <span class="badge badge-blue">Enroll</span>
+  </div>
+  <div class="cert-card">
+    <div class="cert-info">
+      <h4>Google Cloud Associate Cloud Engineer</h4>
+      <p>NCS has 200+ Google Cloud Certified Professionals · Join the team</p>
+    </div>
+    <span class="badge badge-blue">Enroll</span>
+  </div>
+  <div class="cert-card">
+    <div class="cert-info">
+      <h4>AWS Cloud Practitioner</h4>
+      <p>Foundation level · Recommended for all engineers in Year 1</p>
+    </div>
+    <span class="badge badge-blue">Enroll</span>
+  </div>
+</div>
+
+</body>
+</html>

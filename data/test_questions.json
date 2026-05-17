@@ -1,0 +1,185 @@
+{
+  "test_questions": [
+    {
+      "id": 1,
+      "question": "How many days of annual leave do I get in my first year at NCS?",
+      "expected_answer": "After completing 6 months of probation, you are entitled to 12 days of annual leave per year, accruing at 1 day per month.",
+      "category": "leave_policy",
+      "source_doc": "leave_policy.md"
+    },
+    {
+      "id": 2,
+      "question": "How do I apply for leave at NCS?",
+      "expected_answer": "Log in to the HR Portal at https://hr.ncs.internal, navigate to Leave Management > Apply Leave, select leave type, dates, and reason, then submit for Manager Approval.",
+      "category": "leave_policy",
+      "source_doc": "leave_policy.md"
+    },
+    {
+      "id": 3,
+      "question": "How many sick leave days am I entitled to per year?",
+      "expected_answer": "NCS provides 7 days of sick leave per calendar year. These are non-cumulative and non-encashable. Additional sick leave beyond 7 days requires a medical certificate.",
+      "category": "leave_policy",
+      "source_doc": "leave_policy.md"
+    },
+    {
+      "id": 4,
+      "question": "What is the maternity leave policy at NCS?",
+      "expected_answer": "NCS provides 26 weeks (182 days) of paid maternity leave for female employees who have been employed for at least 80 days. This includes 6 weeks post-delivery mandatory rest and nursing breaks of 30 minutes twice a day for 15 months.",
+      "category": "leave_policy",
+      "source_doc": "leave_policy.md"
+    },
+    {
+      "id": 5,
+      "question": "How do I set up the VPN on my laptop?",
+      "expected_answer": "Download Cisco AnyConnect from https://vpn.ncs.internal/downloads, install it, open it and enter vpn.ncs.internal as the server, then sign in with your Employee ID and password followed by MFA via Microsoft Authenticator.",
+      "category": "vpn_setup",
+      "source_doc": "vpn_setup.md"
+    },
+    {
+      "id": 6,
+      "question": "What VPN software does NCS use?",
+      "expected_answer": "NCS uses Cisco AnyConnect Secure Mobility Client as its corporate VPN solution.",
+      "category": "vpn_setup",
+      "source_doc": "vpn_setup.md"
+    },
+    {
+      "id": 7,
+      "question": "How do I connect to VPN on macOS?",
+      "expected_answer": "Visit https://vpn.ncs.internal/downloads, download the AnyConnect macOS PKG file, open and install it, then grant System Extension permissions in System Settings > Privacy & Security. Then open AnyConnect, enter vpn.ncs.internal, and sign in with your credentials and MFA.",
+      "category": "vpn_setup",
+      "source_doc": "vpn_setup.md"
+    },
+    {
+      "id": 8,
+      "question": "What should I do if my VPN keeps disconnecting?",
+      "expected_answer": "Check your internet connection stability, disable power-saving settings that may cut the network adapter, and update Cisco AnyConnect to the latest version.",
+      "category": "vpn_setup",
+      "source_doc": "vpn_setup.md"
+    },
+    {
+      "id": 9,
+      "question": "How do I set up my new laptop on my first day?",
+      "expected_answer": "Collect your laptop from the IT Asset Desk on Ground Floor Room 102, power it on, connect to NCS-Corporate WiFi, sign in with your Microsoft 365 NCS account, change your temporary password, and then install mandatory software like Microsoft 365, Cisco AnyConnect, CrowdStrike, Slack, and Zoom.",
+      "category": "laptop_setup",
+      "source_doc": "laptop_setup.md"
+    },
+    {
+      "id": 10,
+      "question": "What are the password requirements at NCS?",
+      "expected_answer": "Passwords must be at least 12 characters and include uppercase, lowercase, a number, and a special character. You cannot reuse the last 5 passwords, and passwords expire every 90 days.",
+      "category": "laptop_setup",
+      "source_doc": "laptop_setup.md"
+    },
+    {
+      "id": 11,
+      "question": "What mandatory software must I install on my laptop?",
+      "expected_answer": "Mandatory software includes Microsoft 365 (Word, Excel, Teams, Outlook), Cisco AnyConnect, CrowdStrike Falcon, Zscaler Client Connector, 1Password, Slack, Zoom, Google Chrome, and role-specific tools like VS Code or IntelliJ.",
+      "category": "laptop_setup",
+      "source_doc": "laptop_setup.md"
+    },
+    {
+      "id": 12,
+      "question": "What are the steps on my first day at NCS?",
+      "expected_answer": "Report to reception with government ID at 9 AM, meet HR in Conference Room 1A to receive your employee ID and laptop, complete HR formalities and biometrics, attend the IT setup session, then join the onboarding orientation in Training Room B2 in the afternoon, and meet your team.",
+      "category": "onboarding_steps",
+      "source_doc": "onboarding_steps.md"
+    },
+    {
+      "id": 13,
+      "question": "What mandatory trainings must I complete and by when?",
+      "expected_answer": "You must complete Information Security Awareness within 7 days, POSH training within 7 days, Code of Conduct within 7 days, Data Privacy & GDPR within 14 days, and Fire Safety within 30 days. All are available on the LMS at https://lms.ncs.internal.",
+      "category": "onboarding_steps",
+      "source_doc": "onboarding_steps.md"
+    },
+    {
+      "id": 14,
+      "question": "How do I get access to GitLab?",
+      "expected_answer": "Raise an IT ticket for GitLab Developer Access via the IT Service Portal at https://itsupport.ncs.internal. After your account is created, generate an SSH key using ssh-keygen, add the public key to your GitLab profile under SSH Keys, and then clone repositories using the git clone command.",
+      "category": "project_access",
+      "source_doc": "project_access.md"
+    },
+    {
+      "id": 15,
+      "question": "How long does it take to get system access after requesting it?",
+      "expected_answer": "Standard access is provisioned within 1 business day of manager approval. For emergency access in P1 situations, access can be granted within 1 hour with verbal manager approval by calling IT Helpdesk at Extension 1099.",
+      "category": "project_access",
+      "source_doc": "project_access.md"
+    },
+    {
+      "id": 16,
+      "question": "What tools are used for project management at NCS?",
+      "expected_answer": "NCS uses JIRA for sprint planning and bug tracking, Confluence for documentation, GitLab for code repositories and CI/CD, and Slack and Microsoft Teams for communication.",
+      "category": "internal_tools",
+      "source_doc": "internal_tools.md"
+    },
+    {
+      "id": 17,
+      "question": "What is the JIRA workflow at NCS?",
+      "expected_answer": "The JIRA workflow at NCS is: Backlog → To Do → In Progress → Code Review → QA → Done.",
+      "category": "internal_tools",
+      "source_doc": "internal_tools.md"
+    },
+    {
+      "id": 18,
+      "question": "How many days of paternity leave does NCS offer?",
+      "expected_answer": "NCS provides 5 working days of paid paternity leave, which must be taken within 30 days of the child's birth. It is applicable to all permanent male employees.",
+      "category": "leave_policy",
+      "source_doc": "leave_policy.md"
+    },
+    {
+      "id": 19,
+      "question": "How do I raise an IT support ticket?",
+      "expected_answer": "Log in to the IT Service Portal at https://itsupport.ncs.internal using your NCS credentials and submit a ticket. You can also email itsupport@ncs.internal or call Extension 1099.",
+      "category": "internal_tools",
+      "source_doc": "internal_tools.md"
+    },
+    {
+      "id": 20,
+      "question": "What is the branching strategy used in GitLab at NCS?",
+      "expected_answer": "NCS uses GitFlow branching strategy. The main branch is for production, develop for development integration, feature/xxx branches for new features, and hotfix/xxx branches for emergency patches.",
+      "category": "project_access",
+      "source_doc": "project_access.md"
+    },
+    {
+      "id": 21,
+      "question": "Can I carry forward unused annual leave to the next year?",
+      "expected_answer": "Yes, you can carry forward up to 5 days of unused annual leave to the next calendar year.",
+      "category": "leave_policy",
+      "source_doc": "leave_policy.md"
+    },
+    {
+      "id": 22,
+      "question": "What WiFi should I connect to in the office?",
+      "expected_answer": "Connect to NCS-Corporate WiFi in the office. It uses WPA2-Enterprise authentication with your NCS credentials. The password is provided at the IT desk on your joining day.",
+      "category": "laptop_setup",
+      "source_doc": "laptop_setup.md"
+    },
+    {
+      "id": 23,
+      "question": "What is 1Password used for at NCS?",
+      "expected_answer": "1Password Business is used as the company password manager for storing and sharing passwords, secure notes, and MFA credentials. IT creates your account and you receive an invite email. You should never share passwords outside of 1Password.",
+      "category": "internal_tools",
+      "source_doc": "internal_tools.md"
+    },
+    {
+      "id": 24,
+      "question": "When is my 30-day review scheduled?",
+      "expected_answer": "Your 30-day review with your manager is scheduled on Day 30 of joining, as part of the NCS onboarding milestone schedule. There is also a 90-day probation review if applicable.",
+      "category": "onboarding_steps",
+      "source_doc": "onboarding_steps.md"
+    },
+    {
+      "id": 25,
+      "question": "How do I reset my NCS laptop password if I forget it?",
+      "expected_answer": "Visit https://passwordreset.ncs.internal to reset your password online, or call IT Helpdesk at Extension 1099 for assistance.",
+      "category": "laptop_setup",
+      "source_doc": "laptop_setup.md"
+    }
+  ],
+  "metadata": {
+    "total_questions": 25,
+    "categories": ["leave_policy", "vpn_setup", "laptop_setup", "onboarding_steps", "project_access", "internal_tools"],
+    "created_for": "NCS Onboarding Chatbot Evaluation",
+    "version": "1.0"
+  }
+}

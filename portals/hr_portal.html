@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NCS HR Portal</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; }
+  .topbar { background: #0a1628; padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+  .topbar-logo { width: 36px; height: 36px; background: #e8401c; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; }
+  .topbar-title { color: white; font-size: 16px; font-weight: 600; }
+  .topbar-sub { color: #64748b; font-size: 12px; }
+  .nav { background: #111d35; padding: 0 24px; display: flex; gap: 24px; }
+  .nav a { color: #94a3b8; text-decoration: none; padding: 12px 0; font-size: 13px; display: inline-block; border-bottom: 2px solid transparent; }
+  .nav a:hover, .nav a.active { color: #e8401c; border-bottom-color: #e8401c; }
+  .body { padding: 24px; max-width: 1100px; margin: 0 auto; }
+  .welcome { background: #0a1628; border-left: 4px solid #e8401c; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; color: white; }
+  .welcome h2 { font-size: 18px; margin-bottom: 4px; }
+  .welcome p { color: #64748b; font-size: 13px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 24px; }
+  .card { background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0; border-top: 3px solid #e8401c; cursor: pointer; transition: transform 0.15s; }
+  .card:hover { transform: translateY(-2px); }
+  .card-icon { font-size: 28px; margin-bottom: 10px; }
+  .card-title { font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 4px; }
+  .card-sub { font-size: 12px; color: #64748b; }
+  .section-title { font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 12px; }
+  .leave-row { background: white; border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #e2e8f0; }
+  .leave-info h4 { font-size: 13px; font-weight: 600; color: #1e293b; }
+  .leave-info p { font-size: 12px; color: #64748b; margin-top: 2px; }
+  .badge { padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .badge-green { background: #dcfce7; color: #166534; }
+  .badge-amber { background: #fef3c7; color: #92400e; }
+  .badge-blue { background: #dbeafe; color: #1e40af; }
+  .leave-bal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px; }
+  .bal-card { background: white; border-radius: 10px; padding: 14px; border: 1px solid #e2e8f0; text-align: center; }
+  .bal-num { font-size: 28px; font-weight: 700; color: #e8401c; }
+  .bal-lbl { font-size: 11px; color: #64748b; margin-top: 4px; }
+  .apply-btn { background: #e8401c; color: white; border: none; border-radius: 8px; padding: 10px 20px; font-size: 13px; font-weight: 600; cursor: pointer; float: right; }
+  .apply-btn:hover { opacity: 0.9; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-logo">🏢</div>
+  <div>
+    <div class="topbar-title">NCS HR Portal</div>
+    <div class="topbar-sub">NCSI Technologies (India) Private Limited</div>
+  </div>
+</div>
+
+<div class="nav">
+  <a href="#" class="active">Dashboard</a>
+  <a href="#">Leave</a>
+  <a href="#">Payslips</a>
+  <a href="#">Profile</a>
+  <a href="#">Policies</a>
+  <a href="#">Reimbursements</a>
+</div>
+
+<div class="body">
+  <div class="welcome">
+    <h2>👋 Welcome back, Employee</h2>
+    <p>Manage your leave, payslips, HR requests and more from one place.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🏖️</div>
+      <div class="card-title">Apply Leave</div>
+      <div class="card-sub">18 days earned leave remaining</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">💰</div>
+      <div class="card-title">Payslips</div>
+      <div class="card-sub">View and download payslips</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🧾</div>
+      <div class="card-title">Reimbursements</div>
+      <div class="card-sub">Submit expense claims</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">📋</div>
+      <div class="card-title">HR Policies</div>
+      <div class="card-sub">Leave, travel, code of conduct</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">📅</div>
+      <div class="card-title">Holiday List</div>
+      <div class="card-sub">2025 public holidays</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">👤</div>
+      <div class="card-title">My Profile</div>
+      <div class="card-sub">Personal and employment info</div>
+    </div>
+  </div>
+
+  <p class="section-title">Leave Balance</p>
+  <div class="leave-bal">
+    <div class="bal-card"><div class="bal-num">18</div><div class="bal-lbl">Earned Leave</div></div>
+    <div class="bal-card"><div class="bal-num">7</div><div class="bal-lbl">Sick Leave</div></div>
+    <div class="bal-card"><div class="bal-num">7</div><div class="bal-lbl">Casual Leave</div></div>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+    <p class="section-title" style="margin:0;">Recent Leave Requests</p>
+    <button class="apply-btn">+ Apply Leave</button>
+  </div>
+
+  <div class="leave-row">
+    <div class="leave-info">
+      <h4>Annual Leave — Dec 25 to Dec 27, 2024</h4>
+      <p>Applied on Dec 10, 2024 · 3 days</p>
+    </div>
+    <span class="badge badge-amber">Pending Approval</span>
+  </div>
+  <div class="leave-row">
+    <div class="leave-info">
+      <h4>Sick Leave — Nov 14, 2024</h4>
+      <p>Applied on Nov 14, 2024 · 1 day</p>
+    </div>
+    <span class="badge badge-green">Approved</span>
+  </div>
+  <div class="leave-row">
+    <div class="leave-info">
+      <h4>Casual Leave — Oct 2, 2024 (Gandhi Jayanti)</h4>
+      <p>Applied on Sep 30, 2024 · 1 day</p>
+    </div>
+    <span class="badge badge-green">Approved</span>
+  </div>
+</div>
+
+</body>
+</html>

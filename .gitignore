@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# ChromaDB (large vector database — re-created by ingest.py)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs (auto generated)
+logs/
+*.log
+
+# Reports (auto generated)
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Streamlit cache
+.streamlit/
+
+# Large model files
+*.bin
+*.gguf
+*.onnx

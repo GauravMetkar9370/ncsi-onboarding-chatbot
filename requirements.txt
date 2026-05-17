@@ -1,0 +1,47 @@
+# NCS Onboarding Chatbot — Python Dependencies
+# Install with: pip install -r requirements.txt
+# Python version: 3.9+
+
+# ── Core Framework ──────────────────────────────────────────────────────────
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.38
+
+# ── Vector Store ────────────────────────────────────────────────────────────
+chromadb==0.5.3
+
+# ── LLM / Embeddings ────────────────────────────────────────────────────────
+# Ollama Python client (local LLM server)
+ollama==0.2.1
+
+# HuggingFace Sentence Transformers (alternative embeddings)
+sentence-transformers==3.0.1
+huggingface-hub==0.24.0
+
+# ── Document Loading ────────────────────────────────────────────────────────
+unstructured==0.14.10          # Markdown/document parser
+markdown==3.6                  # Markdown parsing support
+
+# ── Frontend ─────────────────────────────────────────────────────────────────
+streamlit==1.37.0
+
+# ── Data & Evaluation ────────────────────────────────────────────────────────
+pandas==2.2.2
+matplotlib==3.9.2
+numpy==1.26.4
+scikit-learn==1.5.1            # For cosine similarity in evaluation
+
+# ── Configuration ────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+tqdm==4.66.4                   # Progress bars for ingestion
+colorama==0.4.6                # Colored terminal output (Windows compat)
+tabulate==0.9.0                # Table formatting for CLI reports
+
+# ── Optional: RAGAS evaluation (comment out if not needed) ──────────────────
+# ragas==0.1.9
+# datasets==2.20.0
+
+# ── Optional: DeepEval (comment out if not needed) ───────────────────────────
+# deepeval==0.21.45
